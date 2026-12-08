@@ -1,0 +1,21 @@
+﻿id_pengunjung,tanggal_kunjungan,jam_masuk,nama_pengunjung,usia,jenis_kelamin,asal_kota,tujuan_kunjungan,durasi_kunjungan_menit,pengeluaran_rp,metode_pembayaran
+TP-001,2026-12-01,10:15,Andi Pratama,24,Laki-laki,Surabaya,Belanja,95,450000,QRIS
+TP-002,2026-12-01,10:42,Siti Rahmawati,29,Perempuan,Sidoarjo,Makan dan minum,80,185000,Debit
+TP-003,2026-12-01,11:05,Budi Santoso,21,Laki-laki,Gresik,Menonton,150,225000,QRIS
+TP-004,2026-12-01,11:30,Dewi Lestari,34,Perempuan,Surabaya,Belanja,125,720000,Kartu kredit
+TP-005,2026-12-02,12:10,Rizky Firmansyah,26,Laki-laki,Mojokerto,Makan dan minum,70,160000,Tunai
+TP-006,2026-12-02,12:35,Nadia Putri,19,Perempuan,Surabaya,Rekreasi,180,275000,QRIS
+TP-007,2026-12-02,13:00,Fajar Nugroho,31,Laki-laki,Lamongan,Belanja,110,560000,Debit
+TP-008,2026-12-02,13:25,Rina Amelia,27,Perempuan,Sidoarjo,Makan dan minum,65,145000,QRIS
+TP-009,2026-12-03,14:05,Agus Setiawan,42,Laki-laki,Surabaya,Keperluan layanan,45,75000,Tunai
+TP-010,2026-12-03,14:40,Maya Sari,23,Perempuan,Gresik,Menonton,155,240000,QRIS
+TP-011,2026-12-03,15:10,Dimas Saputra,28,Laki-laki,Surabaya,Belanja,135,850000,Kartu kredit
+TP-012,2026-12-03,15:35,Intan Permata,32,Perempuan,Sidoarjo,Rekreasi,120,310000,Debit
+TP-013,2026-12-04,16:00,Rudi Hartono,38,Laki-laki,Mojokerto,Makan dan minum,90,210000,Tunai
+TP-014,2026-12-04,16:25,Ayu Wulandari,22,Perempuan,Surabaya,Belanja,105,395000,QRIS
+TP-015,2026-12-04,17:10,Yoga Prakoso,25,Laki-laki,Gresik,Rekreasi,165,285000,Debit
+TP-016,2026-12-05,17:35,Lina Marlina,45,Perempuan,Surabaya,Makan dan minum,75,175000,Tunai
+TP-017,2026-12-05,18:05,Arif Maulana,30,Laki-laki,Sidoarjo,Belanja,145,950000,QRIS
+TP-018,2026-12-06,18:40,Vina Oktaviani,20,Perempuan,Lamongan,Menonton,160,260000,QRIS
+TP-019,2026-12-07,19:15,Hendra Wijaya,36,Laki-laki,Surabaya,Makan dan minum,85,195000,Debit
+TP-012,2026-12-03,15:35,Intan Permata,32,Perempuan,Sidoarjo,Rekreasi,120,310000,Debit

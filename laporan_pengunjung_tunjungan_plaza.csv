@@ -1,0 +1,43 @@
+﻿jenis_baris,id_pengunjung,nama_masked,tanggal_kunjungan,jam_masuk,usia,jenis_kelamin,asal_kota,tujuan_kunjungan,durasi_kunjungan_menit,pengeluaran_rp,metode_pembayaran,indikator,nilai,keterangan
+data,TP-001,A*** P***,2026-12-01,10:15,24,Laki-laki,Surabaya,Belanja,95,450000,QRIS,,,
+data,TP-002,S*** R***,2026-12-01,10:42,29,Perempuan,Sidoarjo,Makan dan minum,80,185000,Debit,,,
+data,TP-003,B*** S***,2026-12-01,11:05,21,Laki-laki,Gresik,Menonton,150,225000,QRIS,,,
+data,TP-004,D*** L***,2026-12-01,11:30,34,Perempuan,Surabaya,Belanja,125,720000,Kartu kredit,,,
+data,TP-005,R*** F***,2026-12-02,12:10,26,Laki-laki,Mojokerto,Makan dan minum,70,160000,Tunai,,,
+data,TP-006,N*** P***,2026-12-02,12:35,19,Perempuan,Surabaya,Rekreasi,180,275000,QRIS,,,
+data,TP-007,F*** N***,2026-12-02,13:00,31,Laki-laki,Lamongan,Belanja,110,560000,Debit,,,
+data,TP-008,R*** A***,2026-12-02,13:25,27,Perempuan,Sidoarjo,Makan dan minum,65,145000,QRIS,,,
+data,TP-009,A*** S***,2026-12-03,14:05,42,Laki-laki,Surabaya,Keperluan layanan,45,75000,Tunai,,,
+data,TP-010,M*** S***,2026-12-03,14:40,23,Perempuan,Gresik,Menonton,155,240000,QRIS,,,
+data,TP-011,D*** S***,2026-12-03,15:10,28,Laki-laki,Surabaya,Belanja,135,850000,Kartu kredit,,,
+data,TP-012,I*** P***,2026-12-03,15:35,32,Perempuan,Sidoarjo,Rekreasi,120,310000,Debit,,,
+data,TP-013,R*** H***,2026-12-04,16:00,38,Laki-laki,Mojokerto,Makan dan minum,90,210000,Tunai,,,
+data,TP-014,A*** W***,2026-12-04,16:25,22,Perempuan,Surabaya,Belanja,105,395000,QRIS,,,
+data,TP-015,Y*** P***,2026-12-04,17:10,25,Laki-laki,Gresik,Rekreasi,165,285000,Debit,,,
+data,TP-016,L*** M***,2026-12-05,17:35,45,Perempuan,Surabaya,Makan dan minum,75,175000,Tunai,,,
+data,TP-017,A*** M***,2026-12-05,18:05,30,Laki-laki,Sidoarjo,Belanja,145,950000,QRIS,,,
+data,TP-018,V*** O***,2026-12-06,18:40,20,Perempuan,Lamongan,Menonton,160,260000,QRIS,,,
+data,TP-019,H*** W***,2026-12-07,19:15,36,Laki-laki,Surabaya,Makan dan minum,85,195000,Debit,,,
+ringkasan,,,,,,,,,,,,Jumlah data awal,20,Jumlah baris dari CSV sumber.
+ringkasan,,,,,,,,,,,,Jumlah duplikat dihapus,1,Duplikasi berdasarkan ID pengunjung.
+ringkasan,,,,,,,,,,,,Jumlah data ditolak,0,Data yang tidak lolos validasi.
+ringkasan,,,,,,,,,,,,Jumlah pengunjung unik,19,Jumlah data setelah pembersihan.
+ringkasan,,,,,,,,,,,,Rata-rata usia,29.1,Satuan: tahun.
+ringkasan,,,,,,,,,,,,Rata-rata durasi kunjungan,113.4,Satuan: menit.
+ringkasan,,,,,,,,,,,,Total pengeluaran simulasi,6665000,Satuan: rupiah; data simulasi.
+ringkasan,,,,,,,,,,,,Asal kota: Surabaya,8,Jumlah pengunjung berdasarkan asal kota.
+ringkasan,,,,,,,,,,,,Asal kota: Sidoarjo,4,Jumlah pengunjung berdasarkan asal kota.
+ringkasan,,,,,,,,,,,,Asal kota: Gresik,3,Jumlah pengunjung berdasarkan asal kota.
+ringkasan,,,,,,,,,,,,Asal kota: Mojokerto,2,Jumlah pengunjung berdasarkan asal kota.
+ringkasan,,,,,,,,,,,,Asal kota: Lamongan,2,Jumlah pengunjung berdasarkan asal kota.
+ringkasan,,,,,,,,,,,,Tujuan kunjungan: Belanja,6,Jumlah pengunjung berdasarkan tujuan kunjungan.
+ringkasan,,,,,,,,,,,,Tujuan kunjungan: Makan dan minum,6,Jumlah pengunjung berdasarkan tujuan kunjungan.
+ringkasan,,,,,,,,,,,,Tujuan kunjungan: Menonton,3,Jumlah pengunjung berdasarkan tujuan kunjungan.
+ringkasan,,,,,,,,,,,,Tujuan kunjungan: Rekreasi,3,Jumlah pengunjung berdasarkan tujuan kunjungan.
+ringkasan,,,,,,,,,,,,Tujuan kunjungan: Keperluan layanan,1,Jumlah pengunjung berdasarkan tujuan kunjungan.
+ringkasan,,,,,,,,,,,,Jenis kelamin: Laki-laki,10,Jumlah pengunjung berdasarkan jenis kelamin.
+ringkasan,,,,,,,,,,,,Jenis kelamin: Perempuan,9,Jumlah pengunjung berdasarkan jenis kelamin.
+ringkasan,,,,,,,,,,,,Metode pembayaran: QRIS,8,Jumlah pengunjung berdasarkan metode pembayaran.
+ringkasan,,,,,,,,,,,,Metode pembayaran: Debit,5,Jumlah pengunjung berdasarkan metode pembayaran.
+ringkasan,,,,,,,,,,,,Metode pembayaran: Tunai,4,Jumlah pengunjung berdasarkan metode pembayaran.
+ringkasan,,,,,,,,,,,,Metode pembayaran: Kartu kredit,2,Jumlah pengunjung berdasarkan metode pembayaran.
